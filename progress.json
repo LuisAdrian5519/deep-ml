@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:32:19.536Z",
+  "generated_at": "2026-12-30T07:01:58.610Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -122,6 +122,17 @@
       "path": "math/0011-determinants-and-trace",
       "first_solved_at": "2026-12-30T06:32:18.571Z",
       "last_pushed_at": "2026-12-30T06:32:18.571Z"
+    },
+    "math:12": {
+      "kind": "math",
+      "id": "12",
+      "title": "Inverse and Rank",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/12",
+      "path": "math/0012-inverse-and-rank",
+      "first_solved_at": "2026-12-30T07:01:57.603Z",
+      "last_pushed_at": "2026-12-30T07:01:57.603Z"
     }
   }
 }
